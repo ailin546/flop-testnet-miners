@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-07T08:11:30Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 20,
+  "count": 21,
   "miners": [
     {
       "name": "m01",
@@ -241,6 +241,18 @@
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 3.2,
       "recommendedEscrowFlop": 4.2,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "chaindeai-m1",
+      "operator": "ailin546",
+      "miner": "5G9WLrBNZynrwUbk8ogd11kYdRnyDQ8YPfyJh5M1Vud1bDzj",
+      "endpoint": "https://m1.chaindeai.org",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
