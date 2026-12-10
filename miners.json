@@ -328,9 +328,6 @@
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
-          "maxTurns": 1024,
-      "maxDurationSeconds": 1200
-    },
     {
       "name": "chaindeai-m2",
       "operator": "ailin546",
